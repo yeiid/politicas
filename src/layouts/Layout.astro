@@ -1,0 +1,111 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = "Política de Privacidad de EcoRaices" } = Astro.props;
+const currentPath = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="author" content="EcoRaices" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    
+    <title>{title}</title>
+    
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>🌱 EcoRaices</h1>
+        <p>Políticas y Términos de Uso</p>
+      </div>
+    </header>
+
+    <nav>
+      <div class="container">
+        <ul>
+          <li>
+            <a href="/" class={currentPath === "/" ? "active" : ""}>
+              Política de Privacidad
+            </a>
+          </li>
+          <li>
+            <a href="/terminos" class={currentPath === "/terminos" ? "active" : ""}>
+              Términos de Servicio
+            </a>
+          </li>
+          <li>
+            <a href="/contacto" class={currentPath === "/contacto" ? "active" : ""}>
+              Contacto
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <div class="container">
+        <slot />
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div>
+            <h3>EcoRaices</h3>
+            <p>Comprometidos con tu privacidad y el medio ambiente.</p>
+          </div>
+          <div>
+            <h4>Enlaces Rápidos</h4>
+            <ul style="list-style: none; padding: 0;">
+              <li><a href="/">Política de Privacidad</a></li>
+              <li><a href="/terminos">Términos de Servicio</a></li>
+              <li><a href="/contacto">Contacto</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Contacto</h4>
+            <p>Email: <a href="mailto:privacidad@ecoraices.com">privacidad@ecoraices.com</a></p>
+            <p>Última actualización: {new Date().toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; {new Date().getFullYear()} EcoRaices. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <style>
+      nav a.active {
+        background-color: var(--color-primary);
+        color: white;
+      }
+    </style>
+  </body>
+</html>
+
+<style is:global>
+  @import '../styles/global.css';
+</style>

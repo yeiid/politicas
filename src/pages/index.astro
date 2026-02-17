@@ -1,17 +1,409 @@
 ---
-
+import Layout from "../layouts/Layout.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout
+	title="Política de Privacidad - EcoRaices"
+	description="Política de privacidad de la aplicación móvil EcoRaices. Información sobre cómo recopilamos, usamos y protegemos tus datos personales."
+>
+	<article>
+		<h1>Política de Privacidad</h1>
+
+		<div class="info-box">
+			<p>
+				<strong>Fecha de última actualización:</strong>
+				{
+					new Date().toLocaleDateString("es-ES", {
+						year: "numeric",
+						month: "long",
+						day: "numeric",
+					})
+				}
+			</p>
+			<p>
+				<strong>Vigencia:</strong> Esta política es efectiva a partir de la
+				fecha de publicación.
+			</p>
+		</div>
+
+		<section class="content-section">
+			<h2>1. Introducción</h2>
+			<p>
+				Bienvenido a <strong>EcoRaices</strong>. Nos comprometemos a
+				proteger tu privacidad y tus datos personales. Esta Política de
+				Privacidad describe cómo recopilamos, usamos, almacenamos y
+				protegemos la información que nos proporcionas al utilizar
+				nuestra aplicación móvil.
+			</p>
+			<p>
+				Al descargar, instalar o utilizar la aplicación EcoRaices,
+				aceptas los términos descritos en esta Política de Privacidad.
+				Si no estás de acuerdo con estos términos, por favor no utilices
+				nuestra aplicación.
+			</p>
+		</section>
+
+		<section class="content-section">
+			<h2>2. Información que Recopilamos</h2>
+
+			<h3>2.1 Información que Proporcionas Directamente</h3>
+			<p>
+				Podemos recopilar la siguiente información cuando la
+				proporcionas voluntariamente:
+			</p>
+			<ul>
+				<li>
+					<strong>Datos de registro:</strong> Nombre, dirección de correo
+					electrónico, número de teléfono
+				</li>
+				<li>
+					<strong>Información de perfil:</strong> Foto de perfil, preferencias
+					de usuario
+				</li>
+				<li>
+					<strong>Contenido generado:</strong> Publicaciones, comentarios,
+					fotos y otros contenidos que compartes
+				</li>
+				<li>
+					<strong>Información de contacto:</strong> Datos que proporcionas
+					al contactarnos para soporte
+				</li>
+			</ul>
+
+			<h3>2.2 Información Recopilada Automáticamente</h3>
+			<p>
+				Cuando utilizas nuestra aplicación, podemos recopilar
+				automáticamente:
+			</p>
+			<ul>
+				<li>
+					<strong>Información del dispositivo:</strong> Modelo, sistema
+					operativo, identificadores únicos del dispositivo
+				</li>
+				<li>
+					<strong>Datos de uso:</strong> Funciones utilizadas, tiempo de
+					uso, interacciones con la aplicación
+				</li>
+				<li>
+					<strong>Datos de ubicación:</strong> Ubicación aproximada o precisa
+					(solo con tu permiso explícito)
+				</li>
+				<li>
+					<strong>Información técnica:</strong> Dirección IP, tipo de navegador,
+					zona horaria, idioma
+				</li>
+				<li>
+					<strong>Datos de rendimiento:</strong> Informes de errores, diagnósticos
+					de la aplicación
+				</li>
+			</ul>
+
+			<h3>2.3 Información de Terceros</h3>
+			<p>
+				Podemos recibir información sobre ti de servicios de terceros,
+				como:
+			</p>
+			<ul>
+				<li>Servicios de autenticación (Google, Facebook, Apple)</li>
+				<li>Servicios de análisis y publicidad</li>
+				<li>Proveedores de servicios de pago</li>
+			</ul>
+		</section>
+
+		<section class="content-section">
+			<h2>3. Cómo Utilizamos tu Información</h2>
+			<p>
+				Utilizamos la información recopilada para los siguientes
+				propósitos:
+			</p>
+			<ul>
+				<li>
+					<strong>Proporcionar y mejorar nuestros servicios:</strong> Operar,
+					mantener y mejorar la funcionalidad de la aplicación
+				</li>
+				<li>
+					<strong>Personalización:</strong> Personalizar tu experiencia
+					y mostrar contenido relevante
+				</li>
+				<li>
+					<strong>Comunicación:</strong> Enviarte notificaciones, actualizaciones
+					y mensajes de soporte
+				</li>
+				<li>
+					<strong>Seguridad:</strong> Detectar, prevenir y abordar problemas
+					técnicos, fraude y actividades ilegales
+				</li>
+				<li>
+					<strong>Análisis:</strong> Analizar el uso de la aplicación para
+					mejorar nuestros servicios
+				</li>
+				<li>
+					<strong>Cumplimiento legal:</strong> Cumplir con obligaciones
+					legales y regulatorias
+				</li>
+				<li>
+					<strong>Marketing:</strong> Enviarte información promocional (solo
+					con tu consentimiento)
+				</li>
+			</ul>
+		</section>
+
+		<section class="content-section">
+			<h2>4. Compartir tu Información</h2>
+			<p>
+				No vendemos tu información personal. Podemos compartir tu
+				información en las siguientes circunstancias:
+			</p>
+
+			<h3>4.1 Proveedores de Servicios</h3>
+			<p>
+				Compartimos información con proveedores de servicios que nos
+				ayudan a operar la aplicación, como:
+			</p>
+			<ul>
+				<li>Servicios de alojamiento en la nube</li>
+				<li>Servicios de análisis (Google Analytics, Firebase)</li>
+				<li>Servicios de procesamiento de pagos</li>
+				<li>Servicios de atención al cliente</li>
+			</ul>
+
+			<h3>4.2 Requisitos Legales</h3>
+			<p>
+				Podemos divulgar tu información si es requerido por ley o en
+				respuesta a procesos legales válidos.
+			</p>
+
+			<h3>4.3 Transferencias Comerciales</h3>
+			<p>
+				En caso de fusión, adquisición o venta de activos, tu
+				información puede ser transferida.
+			</p>
+
+			<h3>4.4 Con tu Consentimiento</h3>
+			<p>
+				Podemos compartir información con terceros cuando nos des tu
+				consentimiento explícito.
+			</p>
+		</section>
+
+		<section class="content-section">
+			<h2>5. Almacenamiento y Seguridad de Datos</h2>
+
+			<h3>5.1 Ubicación de Almacenamiento</h3>
+			<p>
+				Tus datos pueden ser almacenados y procesados en servidores
+				ubicados en diferentes países. Tomamos medidas para garantizar
+				que tus datos estén protegidos según esta política,
+				independientemente de dónde se procesen.
+			</p>
+
+			<h3>5.2 Medidas de Seguridad</h3>
+			<p>
+				Implementamos medidas de seguridad técnicas y organizativas,
+				incluyendo:
+			</p>
+			<ul>
+				<li>Cifrado de datos en tránsito y en reposo</li>
+				<li>Controles de acceso estrictos</li>
+				<li>Monitoreo regular de seguridad</li>
+				<li>Auditorías de seguridad periódicas</li>
+				<li>Protección contra acceso no autorizado</li>
+			</ul>
+
+			<h3>5.3 Retención de Datos</h3>
+			<p>
+				Conservamos tu información personal solo durante el tiempo
+				necesario para cumplir con los propósitos descritos en esta
+				política, a menos que la ley requiera o permita un período de
+				retención más largo.
+			</p>
+		</section>
+
+		<section class="content-section">
+			<h2>6. Tus Derechos y Opciones</h2>
+			<p>
+				Dependiendo de tu ubicación, puedes tener los siguientes
+				derechos:
+			</p>
+
+			<h3>6.1 Acceso y Portabilidad</h3>
+			<ul>
+				<li>Solicitar una copia de tus datos personales</li>
+				<li>
+					Recibir tus datos en un formato estructurado y de uso común
+				</li>
+			</ul>
+
+			<h3>6.2 Rectificación</h3>
+			<ul>
+				<li>Corregir información inexacta o incompleta</li>
+				<li>Actualizar tu información de perfil</li>
+			</ul>
+
+			<h3>6.3 Eliminación</h3>
+			<ul>
+				<li>Solicitar la eliminación de tus datos personales</li>
+				<li>Eliminar tu cuenta de forma permanente</li>
+			</ul>
+
+			<h3>6.4 Restricción y Oposición</h3>
+			<ul>
+				<li>Restringir el procesamiento de tus datos</li>
+				<li>
+					Oponerte al procesamiento de tus datos para ciertos
+					propósitos
+				</li>
+			</ul>
+
+			<h3>6.5 Retirar Consentimiento</h3>
+			<ul>
+				<li>Retirar tu consentimiento en cualquier momento</li>
+				<li>Desactivar notificaciones y comunicaciones de marketing</li>
+			</ul>
+
+			<div class="info-box">
+				<p>
+					<strong>Para ejercer tus derechos:</strong> Contáctanos en
+					<a href="mailto:privacidad@ecoraices.com"
+						>privacidad@ecoraices.com</a
+					>
+				</p>
+			</div>
+		</section>
+
+		<section class="content-section">
+			<h2>7. Privacidad de Menores</h2>
+			<p>
+				Nuestra aplicación no está dirigida a menores de 13 años. No
+				recopilamos intencionalmente información personal de niños
+				menores de 13 años. Si descubrimos que hemos recopilado
+				información de un menor de 13 años, eliminaremos esa información
+				de inmediato.
+			</p>
+			<p>
+				Si eres padre o tutor y crees que tu hijo nos ha proporcionado
+				información personal, contáctanos de inmediato.
+			</p>
+		</section>
+
+		<section class="content-section">
+			<h2>8. Servicios de Terceros</h2>
+			<p>
+				Nuestra aplicación puede contener enlaces o integraciones con
+				servicios de terceros:
+			</p>
+			<ul>
+				<li>
+					<strong>Google Play Services:</strong> Para funcionalidad de la
+					aplicación
+				</li>
+				<li>
+					<strong>Firebase:</strong> Para análisis y notificaciones push
+				</li>
+				<li>
+					<strong>Redes sociales:</strong> Para compartir contenido
+				</li>
+				<li>
+					<strong>Servicios de mapas:</strong> Para funcionalidad de ubicación
+				</li>
+			</ul>
+			<p>
+				Estos servicios tienen sus propias políticas de privacidad. No
+				somos responsables de las prácticas de privacidad de terceros.
+			</p>
+		</section>
+
+		<section class="content-section">
+			<h2>9. Cookies y Tecnologías Similares</h2>
+			<p>
+				Utilizamos cookies y tecnologías similares para mejorar tu
+				experiencia, analizar el uso de la aplicación y personalizar el
+				contenido. Puedes controlar el uso de cookies a través de la
+				configuración de tu dispositivo.
+			</p>
+		</section>
+
+		<section class="content-section">
+			<h2>10. Transferencias Internacionales de Datos</h2>
+			<p>
+				Tus datos pueden ser transferidos y procesados en países fuera
+				de tu país de residencia. Nos aseguramos de que estas
+				transferencias cumplan con las leyes de protección de datos
+				aplicables y que tus datos estén protegidos adecuadamente.
+			</p>
+		</section>
+
+		<section class="content-section">
+			<h2>11. Cambios a esta Política</h2>
+			<p>
+				Podemos actualizar esta Política de Privacidad periódicamente.
+				Te notificaremos sobre cambios significativos mediante:
+			</p>
+			<ul>
+				<li>Notificación dentro de la aplicación</li>
+				<li>Correo electrónico (si lo has proporcionado)</li>
+				<li>
+					Actualización de la fecha de "última actualización" en esta
+					página
+				</li>
+			</ul>
+			<p>
+				Te recomendamos revisar esta política periódicamente para estar
+				informado sobre cómo protegemos tu información.
+			</p>
+		</section>
+
+		<section class="content-section">
+			<h2>12. Contacto</h2>
+			<p>
+				Si tienes preguntas, inquietudes o solicitudes relacionadas con
+				esta Política de Privacidad o nuestras prácticas de datos,
+				contáctanos:
+			</p>
+			<div class="contact-info">
+				<div class="contact-item">
+					<strong>📧 Email:</strong>
+					<a href="mailto:privacidad@ecoraices.com"
+						>privacidad@ecoraices.com</a
+					>
+				</div>
+				<div class="contact-item">
+					<strong>📧 Soporte:</strong>
+					<a href="mailto:soporte@ecoraices.com"
+						>soporte@ecoraices.com</a
+					>
+				</div>
+				<div class="contact-item">
+					<strong>🌐 Sitio web:</strong>
+					<a
+						href="https://ecoraices-proyect.vercel.app"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						https://ecoraices-proyect.vercel.app
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<div class="info-box important">
+			<h3>Cumplimiento con Google Play Store</h3>
+			<p>
+				Esta política de privacidad cumple con los requisitos de Google
+				Play Store para aplicaciones móviles. Nos comprometemos a
+				proteger tu privacidad y a ser transparentes sobre nuestras
+				prácticas de datos.
+			</p>
+		</div>
+
+		<section class="content-section">
+			<h2>13. Consentimiento</h2>
+			<p>
+				Al utilizar nuestra aplicación, consientes la recopilación y el
+				uso de información de acuerdo con esta Política de Privacidad.
+				Si no estás de acuerdo con esta política, por favor no utilices
+				nuestra aplicación.
+			</p>
+		</section>
+	</article>
+</Layout>
